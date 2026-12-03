@@ -6,7 +6,7 @@ import UploadPanel from "./UploadPanel";
 import GameLab from "./GameLab";
 const MAZE=["111111111111","100000100001","101110101101","100010100001","111010111101","100010000001","101111011101","100001010001","101101010111","100100010001","100001000001","111111111111"];
 type Leader={name:string;time:number}|null;
-const totalGames=catalogGames.length;
+const totalGames=catalogGames.length;\nconst rankById=new Map([...catalogGames].sort((a,b)=>b.score-a.score).map((g,index)=>[g.id,index+1]));
 const clean=(v:string)=>v.trim().replace(/[<>]/g,"").slice(0,18)||"بازیکن ناشناس";
 type Lang="fa"|"en";
 type Theme="purple"|"blue"|"green"|"orange"|"mono"|"light";
@@ -15,7 +15,7 @@ const genreEn:Record<string,string>={"همه":"All","ماجراجویی آرام
 const gameText={fa:{leader:"♛ رکورد نفر اول",empty:"هنوز رکوردی ثبت نشده",keys:"کلیدها",clock:"زمان",shrink:"کوچک‌نمایی",expand:"⛶ بزرگ‌نمایی",lost:"نگهبان پیدایت کرد!",won:"از خانه فرار کردی!",title:"خانه سایه‌ها",intro:"سه کلید را پیدا کن، از نگهبان دور بمان و در خروج را باز کن.",winTime:"زمان فرار",player:"نام بازیکن",placeholder:"نامت را بنویس",enter:"ورود به خانه",retry:"تلاش دوباره",controls:"حرکت: W A S D • چرخش: ← → یا Q E",mission:"سه کلید را پیدا کن و به در خروج برس.",keyFound:"کلید پیدا شد! نگهبان کمی سریع‌تر شد...",seconds:"ثانیه"},en:{leader:"♛ TOP RECORD",empty:"No record yet",keys:"Keys",clock:"Time",shrink:"Exit fullscreen",expand:"⛶ Fullscreen",lost:"The guardian found you!",won:"You escaped the house!",title:"Shadow House",intro:"Find three hidden keys, avoid the guardian, and unlock the exit.",winTime:"Escape time",player:"Player name",placeholder:"Enter your name",enter:"Enter the house",retry:"Try again",controls:"Move: W A S D • Turn: ← → or Q E",mission:"Find all three keys and reach the exit.",keyFound:"Key found! The guardian is getting faster...",seconds:"seconds"}};
 
 function Card({g,fav,toggle,open,lang}:{g:CatalogGame;fav:boolean;toggle:()=>void;open:()=>void;lang:Lang}){
- const en=lang==="en",initials=g.title.split(/\s+/).slice(0,2).map(x=>x[0]).join(""),rank=[...catalogGames].sort((a,b)=>b.score-a.score).findIndex(x=>x.id===g.id)+1;
+ const en=lang==="en",initials=g.title.split(/\s+/).slice(0,2).map(x=>x[0]).join(""),rank=rankById.get(g.id)??g.id;
  return <article className="card">
   <div className="poster" style={{"--c1":g.palette[0],"--c2":g.palette[1],"--r":`${(g.id%7)-3}deg`} as React.CSSProperties} aria-label={`${en?"Artwork for":"تصویر بازی"} ${g.title}`}>
    {safeCoverGenres.has(g.genre)&&g.image&&<img className="official-cover" src={g.image} alt={`${g.title} cover artwork`} loading="lazy" decoding="async" onError={e=>e.currentTarget.remove()}/>}
