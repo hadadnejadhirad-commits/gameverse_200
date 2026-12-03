@@ -483,3 +483,17 @@ footer { border-top:1px solid var(--line); background:rgba(0,0,0,.12); }
  .site .web-grid { grid-template-columns:1fr; }
  .site .heroart { transform:scale(.76); transform-origin:center top; margin-bottom:-55px; }
 }
+
+/* Profile visibility and complete responsive footer */
+@media (max-width:900px) { .authbtn { display:flex!important; max-width:155px; overflow:hidden; text-overflow:ellipsis; } .navtools { gap:7px; } }
+@media (max-width:560px) { .authbtn { max-width:112px; min-width:0; padding:0 8px; font-size:8px; } .navtools { flex-wrap:wrap; justify-content:flex-end; } }
+.hirex-footer { margin-top:0; padding:58px max(20px,calc((100vw - 1220px)/2)) 20px; border-top:1px solid var(--line); background:linear-gradient(145deg,#10101e,#080910 72%); color:var(--text); }
+.footer-main { display:grid; grid-template-columns:1.55fr 1fr 1fr 1fr; gap:35px; padding-bottom:38px; }
+.footer-brand .brand { display:inline-flex; margin-bottom:13px; }.footer-brand>p { margin:0 0 9px; color:#d5c9ff; font-size:12px; font-weight:900; letter-spacing:1px; }
+.footer-brand>small { display:block; max-width:290px; color:var(--muted); font-size:10px; line-height:1.9; }
+.footer-column { display:flex; flex-direction:column; align-items:flex-start; gap:12px; }.footer-column>b { margin-bottom:5px; color:var(--cyan); font-size:10px; letter-spacing:1.4px; }
+.footer-column>a,.footer-column>span { color:var(--muted); font-size:11px; transition:color .18s ease; }.footer-column>a:hover { color:var(--text); }
+.footer-bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:9px; }.footer-bottom>a { color:#bba8ff; direction:ltr; letter-spacing:1px; }
+.theme-light .hirex-footer { background:linear-gradient(145deg,#fff,#edf0f7); }.theme-light .footer-brand>p { color:#5945a8; }.theme-light .footer-column>b { color:#087f97; }.theme-light .footer-bottom>a { color:#5945a8; }
+@media(max-width:850px) { .footer-main { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; } }
+@media(max-width:480px) { .hirex-footer { padding-top:42px; } .footer-main { grid-template-columns:1fr 1fr; gap:24px 14px; } .footer-brand { grid-column:1/-1; } .footer-bottom { align-items:flex-start; flex-direction:column; } }
