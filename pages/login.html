@@ -1,40 +1,76 @@
 <!doctype html>
-<html lang="fa" dir="rtl"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080714">
-<title>پروفایل بازیکن | HIREX UNIVERSE</title><meta name="description" content="مدیریت پروفایل بازیکن و علاقه‌مندی‌ها در HIREX UNIVERSE.">
-<link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="manifest" href="./site.webmanifest">
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a16">
+<meta name="description" content="مدیریت پروفایل محلی بازیکن در HIREX UNIVERSE.">
+<title>پروفایل بازیکن | HIREX UNIVERSE</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./site.webmanifest">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#33226b 0,transparent 52%),#070711;color:#f7f5ff;font-family:Inter,Segoe UI,Tahoma,sans-serif;display:grid;place-items:center;padding:24px}
-.shell{width:min(620px,100%);border:1px solid #ffffff24;border-radius:25px;background:linear-gradient(150deg,#16142b,#0c0d19);box-shadow:0 35px 100px #0009;padding:clamp(22px,5vw,42px);position:relative;overflow:hidden}
-.shell:before{content:"";position:absolute;inset:-80px -60px auto;height:190px;background:radial-gradient(ellipse,#8d6fff44,transparent 65%);pointer-events:none}
-.brand{position:relative;display:flex;align-items:center;gap:10px;text-decoration:none;color:white;font-weight:900;letter-spacing:1.5px;font-size:13px}.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#a98cff,#39246d);font-size:20px}
-h1{position:relative;margin:30px 0 8px;font-size:clamp(25px,5vw,34px);letter-spacing:-1px}.sub{position:relative;color:#b8b4ca;line-height:1.9;font-size:13px;margin:0 0 24px}
-.profile-card{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid #ffffff22;border-radius:17px;background:#ffffff09;margin-bottom:22px}
-.avatar{width:66px;height:66px;flex:0 0 66px;border-radius:19px;display:grid;place-items:center;background:linear-gradient(145deg,#9875ff,#3d2c75);font-size:25px;font-weight:950;box-shadow:0 10px 28px #0005}
-.profile-card strong{display:block;font-size:18px;overflow-wrap:anywhere}.profile-card small{display:block;margin-top:6px;color:#aaa5bd;font-size:10px;line-height:1.7}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 22px}.stat{padding:13px;border:1px solid #ffffff1b;border-radius:12px;background:#ffffff08}.stat b{display:block;font-size:20px;color:#c5b4ff}.stat span{color:#aaa5bd;font-size:10px}
-label{display:block;font-size:12px;color:#ded9f1;font-weight:800;margin:0 0 9px}input{width:100%;border:1px solid #ffffff26;background:#070914;color:white;border-radius:11px;padding:14px 13px;font:inherit;outline:none}
-input:focus{border-color:#a98cff;box-shadow:0 0 0 3px #a98cff25}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.primary,.secondary,.logout{min-height:44px;padding:12px 16px;border-radius:11px;font-weight:900;cursor:pointer}.primary{flex:1;border:0;background:linear-gradient(105deg,#9875ff,#5939b4);color:#fff}.secondary,.logout{border:1px solid #ffffff35;background:transparent;color:#e8e2fa}
-.note{margin:20px 0 0;padding:13px;border:1px solid #ffd36b4a;border-radius:10px;background:#ffd36b0d;color:#d8cda8;font-size:11px;line-height:1.9}
-.back{display:inline-block;margin-top:22px;color:#bcaaff;font-size:12px;text-decoration:none}.slogan{margin-top:24px;color:#77718e;font-size:9px;letter-spacing:2px;direction:ltr;text-align:center}
-#status{min-height:22px;margin:12px 0 0;color:#b7f4d0;font-size:11px;line-height:1.7}
-@media(max-width:440px){body{padding:12px}.profile-card{align-items:flex-start}.avatar{width:54px;height:54px;flex-basis:54px}.actions>*{width:100%}}
-</style></head><body><main class="shell">
-<a class="brand" href="./"><span class="mark">H</span><span>HIREX UNIVERSE</span></a>
-<h1>پروفایل بازیکن</h1><p class="sub">نام نمایشی و علاقه‌مندی‌هایت را مدیریت کن. اطلاعات این پروفایل فقط در همین مرورگر ذخیره می‌شود.</p>
+:root{color-scheme:dark;--bg:#080914;--panel:#131426;--line:#ffffff20;--text:#f7f5ff;--muted:#aaa9bf;--accent:#a78bfa}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:24px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 0%,#33226b 0,transparent 52%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",Arial,sans-serif}
+.shell{width:min(680px,100%);padding:clamp(22px,5vw,42px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(150deg,#17162c,#0c0d19);box-shadow:0 28px 80px #0008}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:white;text-decoration:none;font-weight:900;letter-spacing:1px;font-size:13px}.mark{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a98cff,#39246d);font-size:21px}
+button,input{font:inherit}.lang{border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:#ffffff0b;color:#eee8ff;cursor:pointer}
+h1{margin:30px 0 7px;font-size:clamp(26px,5vw,38px)}.sub{margin:0 0 24px;color:var(--muted);font-size:13px;line-height:2}
+.profile-card{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid var(--line);border-radius:18px;background:#ffffff08;margin-bottom:18px}
+.avatar{width:68px;height:68px;flex:0 0 68px;display:grid;place-items:center;border-radius:20px;background:linear-gradient(145deg,#9875ff,#3d2c75);font-size:26px;font-weight:950}
+.profile-card strong{display:block;font-size:18px;overflow-wrap:anywhere}.profile-card small{display:block;margin-top:6px;color:var(--muted);font-size:11px;line-height:1.7}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}.stat{padding:14px;border:1px solid var(--line);border-radius:13px;background:#ffffff07}.stat b{display:block;color:#c5b4ff;font-size:21px}.stat span{color:var(--muted);font-size:11px}
+label{display:block;margin-bottom:9px;font-size:12px;font-weight:800}input{width:100%;padding:14px;border:1px solid #ffffff2a;border-radius:11px;background:#070914;color:white;outline:none}input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a98cff25}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.primary,.secondary{min-height:44px;padding:12px 17px;border-radius:11px;font-weight:900;cursor:pointer}.primary{flex:1;border:0;background:linear-gradient(105deg,#9875ff,#5939b4);color:white}.secondary{border:1px solid #ffffff35;background:transparent;color:#e8e2fa}
+#status{min-height:24px;margin:12px 0 0;color:#b7f4d0;font-size:11px;line-height:1.8}
+.note{margin-top:20px;padding:14px;border:1px solid #ffd36b40;border-radius:12px;background:#ffd36b0b;color:#d8cda8;font-size:11px;line-height:2}
+.back{display:inline-block;margin-top:22px;color:#c7b5ff;font-size:12px;text-decoration:none}.slogan{margin-top:25px;color:#77718e;font-size:9px;letter-spacing:2px;direction:ltr;text-align:center}
+@media(max-width:460px){body{padding:12px}.profile-card{align-items:flex-start}.avatar{width:54px;height:54px;flex-basis:54px}.actions>*{width:100%}}
+</style>
+</head>
+<body>
+<main class="shell">
+<div class="top"><a class="brand" href="./"><span class="mark">H</span><span>HIREX UNIVERSE</span></a><button class="lang" id="lang" type="button">EN</button></div>
+<h1 id="heading">پروفایل بازیکن</h1>
+<p class="sub" id="sub">نام نمایشی و اطلاعات محلی پروفایلت را مدیریت کن.</p>
 <section class="profile-card" aria-live="polite"><div class="avatar" id="avatar">H</div><div><strong id="profile-name">بازیکن مهمان</strong><small id="profile-meta">پروفایل محلی HIREX</small></div></section>
-<div class="stats"><div class="stat"><b id="favorite-count">۰</b><span>بازی ذخیره‌شده در علاقه‌مندی‌ها</span></div><div class="stat"><b id="profile-kind">مهمان</b><span>نوع پروفایل</span></div></div>
-<form id="profile-form"><label for="player-name">نام نمایشی بازیکن</label><input id="player-name" name="player-name" type="text" maxlength="18" minlength="2" autocomplete="nickname" required placeholder="مثلاً Raven-7"><div class="actions"><button class="primary" type="submit">ذخیره تغییرات پروفایل</button><button class="secondary" id="reset-name" type="button">بازگردانی نام</button></div></form>
-<div class="actions"><button id="logout" class="logout" type="button">پاک‌کردن پروفایل این مرورگر</button></div><p id="status" role="status"></p>
-<div class="note"><b>درباره حساب کاربری:</b> این نسخه روی GitHub Pages اجرا می‌شود؛ بنابراین ورود با ایمیل و رمزعبور، همگام‌سازی بین دستگاه‌ها و حساب آنلاین هنوز فعال نیست. هیچ رمز عبوری وارد نکن. نام و علاقه‌مندی‌ها فقط روی همین مرورگر می‌مانند.</div>
-<a class="back" href="./">← بازگشت به HIREX UNIVERSE</a><div class="slogan">ONE UNIVERSE. INFINITE ADVENTURES.</div></main>
+<div class="stats"><div class="stat"><b id="favorite-count">۰</b><span id="favorite-label">بازی در علاقه‌مندی‌ها</span></div><div class="stat"><b id="profile-kind">مهمان</b><span id="kind-label">نوع پروفایل</span></div></div>
+<form id="profile-form"><label id="name-label" for="player-name">نام نمایشی بازیکن</label><input id="player-name" type="text" maxlength="18" minlength="2" autocomplete="nickname" required placeholder="نام دلخواهت را بنویس"><div class="actions"><button class="primary" id="save" type="submit">ذخیره پروفایل</button><button class="secondary" id="reset" type="button">بازگشت به حالت مهمان</button></div></form>
+<p id="status" role="status"></p>
+<div class="note" id="note"><b>نکته:</b> این نسخه روی GitHub Pages اجرا می‌شود؛ حساب آنلاین، رمز عبور و همگام‌سازی بین دستگاه‌ها فعال نیست. نام و علاقه‌مندی‌ها فقط در همین مرورگر ذخیره می‌شوند. هیچ رمز عبوری وارد نکن.</div>
+<a class="back" id="back" href="./">← بازگشت به HIREX UNIVERSE</a>
+<div class="slogan">ONE UNIVERSE. INFINITE ADVENTURES.</div>
+</main>
 <script>
-(()=>{const profileKey="hirex-profile",favoritesKey="gameverse-200-favorites",form=document.getElementById("profile-form"),input=document.getElementById("player-name"),nameNode=document.getElementById("profile-name"),avatar=document.getElementById("avatar"),meta=document.getElementById("profile-meta"),favoriteCount=document.getElementById("favorite-count"),kind=document.getElementById("profile-kind"),status=document.getElementById("status");
+(()=> {
+const profileKey="hirex-profile",favoritesKey="gameverse-200-favorites",languageKey="gameverse-lang";
+const $=id=>document.getElementById(id);
+let lang=localStorage.getItem(languageKey)==="en"?"en":"fa";
+const copy={
+fa:{heading:"پروفایل بازیکن",sub:"نام نمایشی و اطلاعات محلی پروفایلت را مدیریت کن.",guest:"بازیکن مهمان",meta:"پروفایل محلی HIREX",favorites:"بازی در علاقه‌مندی‌ها",kind:"نوع پروفایل",guestKind:"مهمان",name:"نام نمایشی بازیکن",placeholder:"نام دلخواهت را بنویس",save:"ذخیره پروفایل",reset:"بازگشت به حالت مهمان",note:"<b>نکته:</b> این نسخه روی GitHub Pages اجرا می‌شود؛ حساب آنلاین، رمز عبور و همگام‌سازی بین دستگاه‌ها فعال نیست. نام و علاقه‌مندی‌ها فقط در همین مرورگر ذخیره می‌شوند. هیچ رمز عبوری وارد نکن.",back:"← بازگشت به HIREX UNIVERSE",saved:"پروفایل در همین مرورگر ذخیره شد.",cleared:"پروفایل به حالت مهمان برگشت؛ علاقه‌مندی‌ها باقی ماندند.",invalid:"نام باید حداقل ۲ نویسه داشته باشد.",error:"ذخیره‌سازی مرورگر در دسترس نیست."},
+en:{heading:"Player profile",sub:"Manage your display name and local profile details.",guest:"Guest player",meta:"HIREX local profile",favorites:"Games in favorites",kind:"Profile type",guestKind:"Guest",name:"Player display name",placeholder:"Choose a display name",save:"Save profile",reset:"Switch to guest",note:"<b>Note:</b> This GitHub Pages edition does not provide online accounts, passwords or cross-device sync. Your display name and favorites stay in this browser only. Never enter a password here.",back:"← Back to HIREX UNIVERSE",saved:"Profile saved in this browser.",cleared:"Guest profile restored; favorites were kept.",invalid:"Name must contain at least 2 characters.",error:"Browser storage is unavailable."}
+};
 const normalize=value=>String(value||"").trim().replace(/[<>]/g,"").slice(0,18);
-const loadProfile=()=>{try{const saved=JSON.parse(localStorage.getItem(profileKey)||"null"),displayName=normalize(saved?.displayName),favorites=JSON.parse(localStorage.getItem(favoritesKey)||"[]"),safeFavorites=Array.isArray(favorites)?favorites.filter(x=>Number.isInteger(x)&&x>0):[],shownName=displayName||"بازیکن مهمان";nameNode.textContent=shownName;avatar.textContent=shownName.slice(0,1).toLocaleUpperCase("fa-IR");input.value=displayName;favoriteCount.textContent=safeFavorites.length.toLocaleString("fa-IR");kind.textContent=displayName?"مهمان":"ساخته‌نشده";meta.textContent=saved?.createdAt?"عضویت محلی · "+new Date(saved.createdAt).toLocaleDateString("fa-IR"):"هنوز پروفایلی ذخیره نشده است"}catch{localStorage.removeItem(profileKey);localStorage.removeItem(favoritesKey);status.textContent="اطلاعات ذخیره‌شده قابل خواندن نبود؛ داده‌های خراب پاک شدند."}};
-form.addEventListener("submit",event=>{event.preventDefault();const displayName=normalize(input.value);if(displayName.length<2){status.textContent="نام باید حداقل ۲ نویسه داشته باشد.";input.focus();return}let createdAt=new Date().toISOString();try{const old=JSON.parse(localStorage.getItem(profileKey)||"null");if(old?.createdAt)createdAt=old.createdAt}catch{}try{localStorage.setItem(profileKey,JSON.stringify({displayName,kind:"guest",createdAt,updatedAt:new Date().toISOString()}));status.textContent="پروفایل با موفقیت در همین مرورگر ذخیره شد.";loadProfile()}catch{status.textContent="مرورگر اجازه ذخیره‌سازی نداد؛ فضای ذخیره‌سازی را بررسی کن."}});
-document.getElementById("reset-name").addEventListener("click",()=>{input.value=nameNode.textContent==="بازیکن مهمان"?"":nameNode.textContent;input.focus()});
-document.getElementById("logout").addEventListener("click",()=>{try{localStorage.removeItem(profileKey);status.textContent="پروفایل محلی پاک شد؛ علاقه‌مندی‌ها باقی ماندند.";loadProfile()}catch{status.textContent="پاک‌کردن پروفایل انجام نشد."}});
-window.addEventListener("storage",event=>{if([profileKey,favoritesKey].includes(event.key))loadProfile()});loadProfile()})();
-</script></body></html>
+function read(){
+ let profile=null,favorites=[];
+ try{profile=JSON.parse(localStorage.getItem(profileKey)||"null");const list=JSON.parse(localStorage.getItem(favoritesKey)||"[]");favorites=Array.isArray(list)?list.filter(x=>Number.isInteger(x)&&x>0):[]}catch{}
+ const name=normalize(profile&&profile.displayName);
+ $("profile-name").textContent=name||copy[lang].guest;
+ $("avatar").textContent=(name||"H").slice(0,1).toLocaleUpperCase(lang==="fa"?"fa-IR":"en-US");
+ $("player-name").value=name;
+ $("favorite-count").textContent=favorites.length.toLocaleString(lang==="fa"?"fa-IR":"en-US");
+ $("profile-kind").textContent=name?copy[lang].guestKind:copy[lang].guestKind;
+ $("profile-meta").textContent=profile&&profile.createdAt?new Date(profile.createdAt).toLocaleDateString(lang==="fa"?"fa-IR":"en-US"):copy[lang].meta;
+}
+function render(){
+ const t=copy[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";document.title=t.heading+" | HIREX UNIVERSE";
+ $("heading").textContent=t.heading;$("sub").textContent=t.sub;$("favorite-label").textContent=t.favorites;$("kind-label").textContent=t.kind;$("name-label").textContent=t.name;$("player-name").placeholder=t.placeholder;$("save").textContent=t.save;$("reset").textContent=t.reset;$("note").innerHTML=t.note;$("back").textContent=t.back;$("lang").textContent=lang==="fa"?"EN":"فارسی";read();
+}
+$("lang").addEventListener("click",()=>{lang=lang==="fa"?"en":"fa";try{localStorage.setItem(languageKey,lang)}catch{}render()});
+$("profile-form").addEventListener("submit",event=>{event.preventDefault();const displayName=normalize($("player-name").value);if(displayName.length<2){$("status").textContent=copy[lang].invalid;$("player-name").focus();return}try{const old=JSON.parse(localStorage.getItem(profileKey)||"null");const createdAt=old&&old.createdAt?old.createdAt:new Date().toISOString();localStorage.setItem(profileKey,JSON.stringify({displayName,kind:"guest",createdAt,updatedAt:new Date().toISOString()}));$("status").textContent=copy[lang].saved;read()}catch{$("status").textContent=copy[lang].error}});
+$("reset").addEventListener("click",()=>{try{localStorage.removeItem(profileKey);$("status").textContent=copy[lang].cleared;read()}catch{$("status").textContent=copy[lang].error}});
+window.addEventListener("storage",event=>{if([profileKey,favoritesKey,languageKey].includes(event.key)){if(event.key===languageKey)lang=localStorage.getItem(languageKey)==="en"?"en":"fa";render()}});
+render();
+})();
+</script>
+</body>
+</html>
