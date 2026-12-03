@@ -40,7 +40,7 @@ function Card({g,fav,toggle,open,lang}:{g:CatalogGame;fav:boolean;toggle:()=>voi
  const en=lang==="en",initials=g.title.split(/\s+/).slice(0,2).map(x=>x[0]).join(""),rank=[...catalogGames].sort((a,b)=>b.score-a.score).findIndex(x=>x.id===g.id)+1;
  return <article className="card">
   <div className="poster" style={{"--c1":g.palette[0],"--c2":g.palette[1],"--r":`${(g.id%7)-3}deg`} as React.CSSProperties} aria-label={`${en?"Artwork for":"تصویر بازی"} ${g.title}`}>
-   {safeCoverGenres.has(g.genre)&&g.image&&<img className="official-cover" src={g.image} alt={`${g.title} cover artwork`} loading="lazy" decoding="async" onError={e=>{e.currentTarget.style.display="none"}}/>}
+   {safeCoverGenres.has(g.genre)&&g.image&&<img className="official-cover" src={g.image} alt={`${g.title} cover artwork`} loading="lazy" decoding="async" onError={e=>{const img=e.currentTarget;if(!img.dataset.fallback){img.dataset.fallback="1";img.src=img.src.replace("/library_600x900.jpg","/header.jpg")}else img.remove()}}/>}
    <i/><strong>{initials}</strong><span>{g.title}</span><b>#{rank.toLocaleString(en?"en-US":"fa-IR")}</b>
    <button type="button" aria-label={en?"Favorite":"علاقه‌مندی"} className={fav?"fav on":"fav"} onClick={toggle}>{fav?"♥":"♡"}</button>
   </div>
