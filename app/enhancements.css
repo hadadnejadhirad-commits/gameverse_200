@@ -467,3 +467,11 @@ footer { border-top:1px solid var(--line); background:rgba(0,0,0,.12); }
 .theme-light .hirex-footer { background:linear-gradient(145deg,#fff,#edf0f7); }.theme-light .footer-brand>p { color:#5945a8; }.theme-light .footer-column>b { color:#087f97; }.theme-light .footer-bottom>a { color:#5945a8; }
 @media(max-width:850px) { .footer-main { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; } }
 @media(max-width:480px) { .hirex-footer { padding-top:42px; } .footer-main { grid-template-columns:1fr 1fr; gap:24px 14px; } .footer-brand { grid-column:1/-1; } .footer-bottom { align-items:flex-start; flex-direction:column; } }
+
+/* HIREX 249-game hero: replace placeholder orb/cards with one optimized original artwork */
+.site .heroart { height:auto; min-height:0; transform:none; display:flex; align-items:center; justify-content:center; padding:0 6px; }
+.site .heroart:before,.site .heroart:after { display:none !important; }
+.site .heroart img { display:block; width:100%; max-width:620px; height:auto; aspect-ratio:4/3; object-fit:cover; border:1px solid #a68bff80; border-radius:26px; box-shadow:0 28px 85px #0009,0 0 42px #8359e966; }
+@media(max-width:980px) { .site .heroart { width:min(100%,560px); margin:18px auto 0; } }
+@media(max-width:760px) { .site .heroart { width:min(100%,500px); margin:14px auto 0; padding:0; } .site .heroart img { border-radius:18px; } }
+@media(max-width:430px) { .site .heroart { width:100%; margin:12px auto 0; } .site .heroart img { border-radius:14px; } }
