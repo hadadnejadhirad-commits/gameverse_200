@@ -1,37 +1,7 @@
-/* Generated game-cover artwork */
-.grid .poster {
-  background-repeat: no-repeat !important;
-  background-size: 400% 200% !important;
-  background-color: #080910 !important;
-}
-.grid .poster > i { display: none; }
-.grid .poster > strong { position: absolute; right: 12px; bottom: 34px; z-index: 3; font-size: 23px; opacity: .2; }
-.grid .card:nth-child(24n + 1) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 0 0 !important; }
-.grid .card:nth-child(24n + 2) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 33.333% 0 !important; }
-.grid .card:nth-child(24n + 3) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 66.667% 0 !important; }
-.grid .card:nth-child(24n + 4) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 100% 0 !important; }
-.grid .card:nth-child(24n + 5) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 0 100% !important; }
-.grid .card:nth-child(24n + 6) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 33.333% 100% !important; }
-.grid .card:nth-child(24n + 7) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 66.667% 100% !important; }
-.grid .card:nth-child(24n + 8) .poster { background-image: url("/images/game-covers-action.webp") !important; background-position: 100% 100% !important; }
-.grid .card:nth-child(24n + 9) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 0 0 !important; }
-.grid .card:nth-child(24n + 10) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 33.333% 0 !important; }
-.grid .card:nth-child(24n + 11) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 66.667% 0 !important; }
-.grid .card:nth-child(24n + 12) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 100% 0 !important; }
-.grid .card:nth-child(24n + 13) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 0 100% !important; }
-.grid .card:nth-child(24n + 14) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 33.333% 100% !important; }
-.grid .card:nth-child(24n + 15) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 66.667% 100% !important; }
-.grid .card:nth-child(24n + 16) .poster { background-image: url("/images/game-covers-worlds.webp") !important; background-position: 100% 100% !important; }
-.grid .card:nth-child(24n + 17) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 0 0 !important; }
-.grid .card:nth-child(24n + 18) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 33.333% 0 !important; }
-.grid .card:nth-child(24n + 19) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 66.667% 0 !important; }
-.grid .card:nth-child(24n + 20) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 100% 0 !important; }
-.grid .card:nth-child(24n + 21) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 0 100% !important; }
-.grid .card:nth-child(24n + 22) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 33.333% 100% !important; }
-.grid .card:nth-child(24n + 23) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 66.667% 100% !important; }
-.grid .card:nth-child(24n + 24) .poster { background-image: url("/images/game-covers-indie.webp") !important; background-position: 100% 100% !important; }
-.cardbody > p { height: 92px !important; line-height: 1.75 !important; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; }
-
+/* Use each title's real cover when available; keep a clean title-colour fallback. */
+.grid .poster { background-image:linear-gradient(145deg,var(--c1),var(--c2)) !important; background-size:auto !important; }
+.grid .poster > i { display:none; }
+.grid .poster > strong { position:absolute; right:12px; bottom:34px; z-index:3; font-size:23px; opacity:.2; }
 /* Fifth, fully monochrome theme */
 .theme-mono { --bg: #050505; --panel: #121212; --violet: #fff; --cyan: #d8d8d8; --pink: #fff; --gold: #ececec; --muted: #a8a8a8; }
 .theme-picker .mono { background: linear-gradient(135deg, #fff 0 50%, #050505 50%); }
@@ -42,11 +12,11 @@
 
 /* Story film */
 .story-film { position: absolute; inset: 0; z-index: 12; overflow: hidden; display: flex; align-items: flex-end; padding: 70px clamp(24px, 7vw, 90px); background: #020306; direction: rtl; }
-.story-film:before { content: ""; position: absolute; inset: -8%; background-repeat: no-repeat; background-size: 400% 200%; animation: film-pan 8.4s linear both; filter: brightness(.56) saturate(.75); }
+.story-film:before { content: ""; position: absolute; inset: -8%; background-repeat: no-repeat; background-size: cover; background-position: center; animation: film-pan 8.4s linear both; filter: brightness(.56) saturate(.75); }
 .story-film:after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.96), rgba(0,0,0,.22) 65%, rgba(0,0,0,.6)), linear-gradient(transparent 55%, #020306); }
-.story-film.scene-0:before { background-image: url("/images/game-covers-action.webp"); background-position: 0 0; }
-.story-film.scene-1:before { background-image: url("/images/game-covers-indie.webp"); background-position: 33.333% 0; }
-.story-film.scene-2:before { background-image: url("/images/game-covers-worlds.webp"); background-position: 66.667% 100%; }
+.story-film.scene-0:before { background-image: url("/images/film-basement.webp"); background-position: center; }
+.story-film.scene-1:before { background-image: url("/images/film-elevator.webp"); background-position: center; }
+.story-film.scene-2:before { background-image: url("/images/film-soldier.webp"); background-position: center; }
 .film-noise { position: absolute; inset: 0; z-index: 2; opacity: .18; pointer-events: none; background-image: repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,.08) 4px); }
 .film-copy { position: relative; z-index: 4; width: min(650px, 82%); animation: film-copy-in .65s ease both; }
 .film-copy small { color: #ff657f; letter-spacing: 3px; font: 10px Impact, sans-serif; }
