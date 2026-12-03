@@ -2,10 +2,10 @@ import type {Metadata} from "next";
 import "./globals.css";
 import "./enhancements.css";
 
-const siteUrl = "https://hadadnejadhad-commits.github.io/gameverse_200/";
+const siteUrl = "https://hadadnejadhirad-commits.github.io/gameverse_200/";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hadadnejadhirad-commits.github.io/gameverse_200/"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "HIREX UNIVERSE | One Universe. Infinite Adventures.",
     template: "%s | HIREX UNIVERSE",
