@@ -14,7 +14,7 @@
 .shell{width:min(680px,100%);padding:clamp(22px,5vw,42px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(150deg,#17162c,#0c0d19);box-shadow:0 28px 80px #0008}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:white;text-decoration:none;font-weight:900;letter-spacing:1px;font-size:13px}.mark{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a98cff,#39246d);font-size:21px}
 button,input{font:inherit}.lang{border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:#ffffff0b;color:#eee8ff;cursor:pointer}
-.heading-row{display:flex;direction:ltr;align-items:center;gap:18px;margin:30px 0 7px;min-height:142px}.heading-copy{flex:1;min-width:0;direction:rtl;text-align:right}.heading-art{display:block;width:178px;height:134px;flex:0 0 178px;object-fit:cover;object-position:center;border:1px solid #a78bfa70;border-radius:19px;box-shadow:0 14px 36px #0008,0 0 26px #7051d933}h1{margin:0 0 7px;font-size:clamp(26px,5vw,38px)}.sub{margin:0 0 24px;color:var(--muted);font-size:13px;line-height:2}
+h1{margin:30px 0 7px;font-size:clamp(26px,5vw,38px)}.sub{margin:0 0 24px;color:var(--muted);font-size:13px;line-height:2}
 .profile-card{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid var(--line);border-radius:18px;background:#ffffff08;margin-bottom:18px}
 .avatar{width:68px;height:68px;flex:0 0 68px;display:grid;place-items:center;border-radius:20px;background:linear-gradient(145deg,#9875ff,#3d2c75);font-size:26px;font-weight:950}
 .profile-card strong{display:block;font-size:18px;overflow-wrap:anywhere}.profile-card small{display:block;margin-top:6px;color:var(--muted);font-size:11px;line-height:1.7}
@@ -24,14 +24,14 @@ label{display:block;margin-bottom:9px;font-size:12px;font-weight:800}input{width
 #status{min-height:24px;margin:12px 0 0;color:#b7f4d0;font-size:11px;line-height:1.8}
 .note{margin-top:20px;padding:14px;border:1px solid #ffd36b40;border-radius:12px;background:#ffd36b0b;color:#d8cda8;font-size:11px;line-height:2}
 .back{display:inline-block;margin-top:22px;color:#c7b5ff;font-size:12px;text-decoration:none}.slogan{margin-top:25px;color:#77718e;font-size:9px;letter-spacing:2px;direction:ltr;text-align:center}
-@media(max-width:460px){body{padding:12px}.heading-row{gap:11px;min-height:0;margin:24px 0 7px}.heading-art{width:112px;height:104px;flex-basis:112px;border-radius:14px}.heading-copy h1{font-size:25px}.profile-card{align-items:flex-start}.avatar{width:54px;height:54px;flex-basis:54px}.actions>*{width:100%}}
+@media(max-width:460px){body{padding:12px}.profile-card{align-items:flex-start}.avatar{width:54px;height:54px;flex-basis:54px}.actions>*{width:100%}}
 </style>
 </head>
 <body>
 <main class="shell">
 <div class="top"><a class="brand" href="./"><span class="mark">H</span><span>HIREX UNIVERSE</span></a><button class="lang" id="lang" type="button">EN</button></div>
-<div class="heading-row"><img class="heading-art" src="./images/hirex-profile-portal.webp" alt="دروازهٔ کهکشانی HIREX UNIVERSE" width="440" height="293" decoding="async" fetchpriority="high"><div class="heading-copy"><h1 id="heading">پروفایل بازیکن</h1>
-<p class="sub" id="sub">نام نمایشی و اطلاعات محلی پروفایلت را مدیریت کن.</p></div></div>
+<h1 id="heading">پروفایل بازیکن</h1>
+<p class="sub" id="sub">نام نمایشی و اطلاعات محلی پروفایلت را مدیریت کن.</p>
 <section class="profile-card" aria-live="polite"><div class="avatar" id="avatar">H</div><div><strong id="profile-name">بازیکن مهمان</strong><small id="profile-meta">پروفایل محلی HIREX</small></div></section>
 <div class="stats"><div class="stat"><b id="favorite-count">۰</b><span id="favorite-label">بازی در علاقه‌مندی‌ها</span></div><div class="stat"><b id="profile-kind">مهمان</b><span id="kind-label">نوع پروفایل</span></div></div>
 <form id="profile-form"><label id="name-label" for="player-name">نام نمایشی بازیکن</label><input id="player-name" type="text" maxlength="18" minlength="2" autocomplete="nickname" required placeholder="نام دلخواهت را بنویس"><div class="actions"><button class="primary" id="save" type="submit">ذخیره پروفایل</button><button class="secondary" id="reset" type="button">بازگشت به حالت مهمان</button></div></form>

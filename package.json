@@ -14,7 +14,10 @@
     "test": "npm run build && node --test tests/rendered-html.test.mjs",
     "validate:artifact": "bash scripts/validate-artifact.sh",
     "lint": "bash scripts/sites-env.sh -- eslint . --ignore-pattern dist --ignore-pattern .next",
-    "db:generate": "bash scripts/sites-env.sh -- drizzle-kit generate"
+    "db:generate": "bash scripts/sites-env.sh -- drizzle-kit generate",
+    "predev": "node scripts/assemble-hero-art.mjs",
+    "prebuild": "node scripts/assemble-hero-art.mjs",
+    "prebuild:pages": "node scripts/assemble-hero-art.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",
