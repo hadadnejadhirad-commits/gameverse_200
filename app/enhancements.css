@@ -475,3 +475,40 @@ footer { border-top:1px solid var(--line); background:rgba(0,0,0,.12); }
 @media(max-width:980px) { .site .heroart { width:min(100%,560px); margin:18px auto 0; } }
 @media(max-width:760px) { .site .heroart { width:min(100%,500px); margin:14px auto 0; padding:0; } .site .heroart img { border-radius:18px; } }
 @media(max-width:430px) { .site .heroart { width:100%; margin:12px auto 0; } .site .heroart img { border-radius:14px; } }
+
+/* HIREX Learning launch announcement and reserved future download slot */
+.site .learning-promo {
+  position:relative; z-index:41; width:100%; min-height:66px; padding:10px clamp(16px,4vw,58px);
+  display:flex; align-items:center; justify-content:space-between; gap:18px;
+  color:#f8f6ff; background:linear-gradient(100deg,#191333 0%,#30205f 48%,#102b42 100%);
+  border-bottom:1px solid #a68aff55; box-shadow:0 8px 26px #0003;
+}
+.site .learning-promo-copy { min-width:0; display:flex; align-items:center; gap:12px; }
+.site .learning-promo-mark {
+  flex:0 0 34px; width:34px; height:34px; display:grid; place-items:center; border-radius:11px;
+  color:#fff; font-size:19px; background:linear-gradient(145deg,#9b75ff,#38b9d1);
+  box-shadow:0 5px 18px #8e6bf455;
+}
+.site .learning-promo-copy>div { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 7px; }
+.site .learning-promo-copy strong { color:#fff; font-size:13px; font-weight:900; }
+.site .learning-promo-copy>div>span { color:#d5c9ff; font-size:13px; font-weight:800; }
+.site .learning-download-slot {
+  flex:0 0 auto; display:flex; align-items:center; justify-content:center; gap:9px; min-height:39px;
+  padding:0 15px; border:1px dashed #c3adff9c; border-radius:10px;
+  color:#eee8ff; background:#ffffff0d; font-size:10px; font-weight:900; letter-spacing:.2px;
+  opacity:1; cursor:not-allowed; white-space:nowrap;
+}
+.site .learning-download-slot span { padding:4px 7px; border-radius:6px; color:#d2f6ff; background:#38b9d12c; font-size:8px; }
+.theme-light .learning-promo { color:#20183b; background:linear-gradient(100deg,#e9e1ff,#e2f5fb); border-bottom-color:#b8a6e9; }
+.theme-light .learning-promo-copy strong { color:#251947; }
+.theme-light .learning-promo-copy>div>span { color:#51417f; }
+.theme-light .learning-download-slot { color:#37265f; border-color:#8066c5; background:#ffffff80; }
+.theme-light .learning-download-slot span { color:#07586b; background:#8bdbea55; }
+@media(max-width:640px) {
+  .site .learning-promo { min-height:0; padding:11px 13px; align-items:flex-start; flex-direction:column; gap:9px; }
+  .site .learning-promo-copy { align-items:flex-start; gap:9px; }
+  .site .learning-promo-mark { flex-basis:29px; width:29px; height:29px; font-size:16px; }
+  .site .learning-promo-copy>div { display:block; line-height:1.7; }
+  .site .learning-promo-copy strong,.site .learning-promo-copy>div>span { font-size:11px; }
+  .site .learning-download-slot { min-height:34px; width:100%; font-size:9px; }
+}
